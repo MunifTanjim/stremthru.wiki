@@ -70,10 +70,10 @@ services:
     restart: always
 
   stremthru:
-    image: muniftanjim/stremthru
+    image: muniftanjim/stremthru:latest-heavy
     build:
       context: ./stremthru
-      dockerfile: ./Dockerfile
+      dockerfile: ./heavy.Dockerfile
     labels:
       - traefik.enable=true
       - traefik.http.routers.stremthru.rule=Host(`stremthru.<YOUR_DOMAIN_HERE>`)
