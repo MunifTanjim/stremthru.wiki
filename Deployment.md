@@ -91,6 +91,11 @@ services:
 **Run**
 
 ```sh
+# build
 docker compose build stremthru
+# or pull
+docker compose pull stremthru
+
+# start
 docker compose up -d traefik warp stremthru
 ```
