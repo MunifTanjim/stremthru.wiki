@@ -16,7 +16,7 @@ cd stremthru
 cp .env.example .env.prod
 ```
 
-**Config: `.env.prod`**
+**Config: `stremthru/.env.prod`**
 
 ```env
 STREMTHRU_HTTP_PROXY=http://warp:1080
