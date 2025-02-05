@@ -1,4 +1,6 @@
-## Upstream Addon Extractor
+# Upstream Addon Transformer
+
+## Extractor
 
 **Torrentio**
 
@@ -16,4 +18,10 @@ bingeGroup
 (?i)(?<codec>hevc|avc|mpeg|xvid|av1|x264|x265|h264|h265)
 (?i)(?<bitdepth>\d+bit)
 (?i)(?<quality>cam|scr|dvd|vhs|r5|(?:\w+(?:rip|ray|mux|tv))|(?:(?:tele|web)\w+))
+```
+
+## Template
+
+## Name
+
 ```
