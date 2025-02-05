@@ -22,6 +22,18 @@ bingeGroup
 
 ## Template
 
-## Name
+### Name
 
+```
+[{{if .IsCached}}⚡️{{end}}{{.Debrid}}]
+{{.Addon}}
+{{.Resolution}}
+```
+
+### Title
+
+```
+🎥 {{.Quality}} 🎞️ {{.Codec}}
+{{if ne .Size ""}}📦 {{.Size}}{{end}}{{if ne .HDR ""}}📺 {{.HDR}}{{end}}{{if ne .Filename ""}}
+📄 {{.Filename}}{{end}}
 ```
