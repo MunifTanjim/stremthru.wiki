@@ -25,8 +25,8 @@ bingeGroup
 ### Name
 
 ```
-[{{if .IsCached}}⚡️{{end}}{{.Debrid}}]
-{{.Addon}}
+{{if ne .Debrid ""}}[{{if .IsCached}}⚡️{{end}}{{.Debrid}}]
+{{end}}{{.Addon}}
 {{.Resolution}}
 ```
 
