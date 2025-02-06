@@ -2,7 +2,7 @@
 
 ## Extractor
 
-**Torrentio**
+### Torrentio
 
 ```
 name
@@ -20,7 +20,7 @@ url
 (?i)\/(?<hash>[a-f0-9]{40})\/[^/]+\/(?<fileidx>\d+)\/
 ```
 
-**Mediafusion**
+### Mediafusion
 
 ```
 name
@@ -38,7 +38,9 @@ url
 
 ## Template
 
-### Name
+### Example
+
+**Name**
 
 ```
 {{if ne .Debrid ""}}[{{if .IsCached}}⚡️{{end}}{{.Debrid}}]
@@ -46,7 +48,7 @@ url
 {{.Resolution}}
 ```
 
-### Description
+**Description**
 
 ```
 🎥 {{.Quality}}{{if ne .Codec ""}} 🎞️ {{.Codec}}{{end}}
