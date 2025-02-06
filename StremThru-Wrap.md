@@ -51,7 +51,7 @@ url
 **Description**
 
 ```
-🎥 {{.Quality}}{{if ne .Codec ""}} 🎞️ {{.Codec}}{{end}}
+{{if ne .Quality ""}}🎥 {{.Quality}} {{end}}{{if ne .Codec ""}}🎞️ {{.Codec}}{{end}}
 {{if ne .Size ""}}📦 {{.Size}} {{end}}{{if ne .HDR ""}}📺 {{.HDR}}{{end}}{{if ne .Filename ""}}
 📄 {{.Filename}}{{end}}
 ```
