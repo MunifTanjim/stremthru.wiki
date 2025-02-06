@@ -8,7 +8,7 @@
 name
 (?i)^(?:\[(?<debrid>\w+?)(?<cached>\+?)\] )?(?<addon>\w+)\n(?<resolution>[^kp]+[kp])?(?: 3D(?: SBS))?(?: (?<hdr>.+))?
 
-title
+description
 ^(?<title>.+)\n(?:(?<filename>[^👤].+)\n)?👤.+ 💾 (?<size>.+) ⚙️ (?<site>\w+)(?:\n(?<lang>.+))?$
 
 url
@@ -30,7 +30,7 @@ bingeGroup
 {{.Resolution}}
 ```
 
-### Title
+### Description
 
 ```
 🎥 {{.Quality}}{{if ne .Codec ""}} 🎞️ {{.Codec}}{{end}}
