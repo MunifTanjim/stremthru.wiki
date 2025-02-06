@@ -33,7 +33,7 @@ bingeGroup
 ### Title
 
 ```
-🎥 {{.Quality}} 🎞️ {{.Codec}}
+🎥 {{.Quality}}{{if ne .Codec ""}} 🎞️ {{.Codec}}{{end}}
 {{if ne .Size ""}}📦 {{.Size}}{{end}}{{if ne .HDR ""}}📺 {{.HDR}}{{end}}{{if ne .Filename ""}}
 📄 {{.Filename}}{{end}}
 ```
