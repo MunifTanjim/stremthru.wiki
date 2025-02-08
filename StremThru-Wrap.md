@@ -46,7 +46,7 @@ description
 ^(?<title>.+)\n(?:(?<filename>.+)\n)?⚡? 📺 (?<resollution>[^ ]+) 💾 (?<size>[\d.]+ [^ ]+) (?:👤 \d+)? ⚙️ (?<site>[^ ]+)
 
 url
-\/(?<hash>[a-f0-9]{40})
+\/(?<hash>[a-f0-9]{40})(?:\/(?<season>\d+)\/(?<episode>\d+))?
 ```
 
 ## Template
