@@ -36,6 +36,19 @@ url
 \/stream\/(?<hash>[a-f0-9]{40})\/
 ```
 
+### Debridio
+
+```
+name
+(?i)^(?:\[(?<debrid>\w+?)(?<cached>\+?)\] \n)?(?<addon>\w+) (?:Other|(?<resolution>\d[^kp]*[kp]))
+
+description
+^(?<title>.+)\n(?:(?<filename>.+)\n)?⚡? 📺 (?<resollution>[^ ]+) 💾 (?<size>[\d.]+ [^ ]+) (?:👤 \d+)? ⚙️ (?<site>[^ ]+)
+
+url
+\/(?<hash>[a-f0-9]{40})
+```
+
 ## Template
 
 ### Example
