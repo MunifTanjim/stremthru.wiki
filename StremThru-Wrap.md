@@ -8,7 +8,7 @@ The built-in extractors have a `✨` prefix in their name.
 
 ### Custom Extractor
 
-If you're building a custom extractor, here's the list of fields: https://github.com/MunifTanjim/stremthru/blob/d581386b9d2dd6c4de918fbb0c2ceecc05b262a6/internal/stremio/transformer/stream_extractor.go#L18-L43
+If you're building a custom extractor, here's the list of fields: https://github.com/MunifTanjim/stremthru/blob/7775de7f5a581ed9b7260f3087cd168f85cbb65a/internal/stremio/transformer/stream_extractor.go#L18-L43
 
 These fields can be used as the name of regex capture group.
 
@@ -24,7 +24,9 @@ The built-in templates have a `✨` prefix in their name.
 
 The result of the extractor can be used in the template.
 
-The type of the result can be found here: https://github.com/MunifTanjim/stremthru/blob/d581386b9d2dd6c4de918fbb0c2ceecc05b262a6/internal/stremio/transformer/stream_extractor.go#L125-L137
+The type of the result can be found here:
+- https://github.com/MunifTanjim/stremthru/blob/7775de7f5a581ed9b7260f3087cd168f85cbb65a/internal/stremio/transformer/stream_extractor.go#L126-L138
+- https://github.com/MunifTanjim/go-ptt/blob/3e7c3e0283680bba8266f4e542c5c8daa5608897/ptt.go#L76-L120
 
 There are also some helper functions that can be used in the template: https://github.com/MunifTanjim/stremthru/blob/d581386b9d2dd6c4de918fbb0c2ceecc05b262a6/internal/stremio/transformer/funcmap.go#L202-L226
 
