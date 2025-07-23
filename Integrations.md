@@ -11,6 +11,23 @@
   STREMTHRU_FEATURE=+anime
   ```
 
+## GitHub
+
+**Used for**
+
+- Cloning and pulling GitHub repositories
+
+### Configure
+
+- Create a Fine-grained Personal Access Token at https://github.com/settings/personal-access-tokens
+  - Set _Expiration_ to _No expiration_
+- Set:
+  ```
+  STREMTHRU_INTEGRATION_GITHUB_USER=
+  STREMTHRU_INTEGRATION_GITHUB_TOKEN=
+  ```
+
+
 ## TMDB
 
 **Used for**
