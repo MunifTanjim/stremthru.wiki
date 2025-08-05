@@ -36,6 +36,10 @@
 
 ### Configure
 
+- Set:
+  ```
+  STREMTHRU_BASE_URL=https://stremthru.domain.xyz
+  ```
 - Copy _API Read Access Token_ from https://www.themoviedb.org/settings/api
 - Set:
   ```
@@ -49,6 +53,7 @@
 - StremThru List
 
 ### Configure
+
 - Set:
   ```
   STREMTHRU_BASE_URL=https://stremthru.domain.xyz
