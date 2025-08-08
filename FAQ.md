@@ -1,3 +1,11 @@
+## Features
+
+#### Can I disable all non-core features?
+
+```
+STREMTHRU_FEATURE=-dmm_hashlist,-imdb_title,-stremio_list,-stremio_sidekick,-stremio_store,-stremio_torz,-stremio_wrap
+```
+
 ## StremThru Store
 
 #### What exactly the "Enable WebDL" toggle does?
