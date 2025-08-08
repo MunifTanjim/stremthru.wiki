@@ -2,7 +2,7 @@
 
 #### Can I disable all non-core features?
 
-```
+```env
 STREMTHRU_FEATURE=-dmm_hashlist,-imdb_title,-stremio_list,-stremio_sidekick,-stremio_store,-stremio_torz,-stremio_wrap
 ```
 
