@@ -51,6 +51,7 @@
 **Used for**
 
 - StremThru List
+- Dashboard - Vault 
 
 ### Configure
 
