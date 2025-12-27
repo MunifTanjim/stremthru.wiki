@@ -44,3 +44,9 @@ Resolution != "4k"
 ```go
 Resolution >= "1080p" && Quality >= "WEB"
 ```
+
+**Exclude Unwanted Languages**:
+
+```go
+len(Languages) == 0 || "sk" in Languages || "cs" in Languages || "en" in Languages
+```
