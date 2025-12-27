@@ -18,6 +18,8 @@ Everything from parsed torrent title:
 - **`File.Idx`** (`int`): file index (0-based)
 - **`Hash`** (`string`): torrent info hash
 - **`IsPrivate`** (`bool`)
+- **`Raw.Name`** (`string`)
+- **`Raw.Description`** (`string`)
 - **`Season`** (`int`): season number (`-1` for movies)
 - **`Seeders`** (`int`): number of seeders
 - **`Store.Name`** (string): `alldebrid`, `debrider`, `debridlink` `easydebrid`, `offcloud`, `pikpak`, `premiumize`, `realdebrid`, `torbox`
