@@ -1,9 +1,2 @@
-## Discord
-
-- https://go.muniftanjim.dev/discord
-
-## Guides
-
-- https://docs.elfhosted.com/app/stremthru/
-- https://rentry.co/stremthru
-- https://rentry.co/stremthru-gluetun
+> [!IMPORTANT]  
+> Documentation: https://docs.stremthru.13377001.xyz
